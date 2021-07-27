@@ -28,3 +28,8 @@ Since the JavaScript is loaded as regular ES modules, you'll have to trust that 
 If you pick jsdelivr, you will be able to specify the version you want to have "installed", so to speak. Just as an example, you could pick the old `0.2.0` release. Note: don't actually use v0.2.0 as it has known bugs.
 
 https://cdn.jsdelivr.net/gh/avindra/mikiwedia@0.2.0/index.js
+
+Additional design principles for JavaScript-related code:
+
+* Avoid using third-party libraries
+* Lazy-load modules with [dynamic imports](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import#dynamic_imports) if necessary (growth)
