@@ -33,3 +33,5 @@ Additional design principles for JavaScript-related code:
 
 * Avoid using third-party libraries
 * Lazy-load modules with [dynamic imports](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import#dynamic_imports) if necessary (growth)
+* Use basic `fetch` whenever possible
+* No jQuery - assume Wikimedia removes it one day
