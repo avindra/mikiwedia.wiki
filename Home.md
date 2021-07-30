@@ -29,7 +29,7 @@ If you pick jsdelivr, you will be able to specify the version you want to have "
 
 This is the code to use in `common.js`.
 
-(Note: you can run this in your console to test the script. (Firefox: `ctrl`+`shift`+`k`, Chrome: `ctrl`+`shift`+`i`)).
+(Note: you can run this in your console to test the script. (Firefox/Chrome: `ctrl`+`shift`+`i`)).
 
 ```js
 const el = document.createElement("script");
