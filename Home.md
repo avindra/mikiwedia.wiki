@@ -57,3 +57,11 @@ Additional design principles for JavaScript-related code:
 * Lazy-load modules with [dynamic imports](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import#dynamic_imports) if necessary (growth)
 * Use basic `fetch` whenever possible
 * No jQuery - assume Wikimedia removes it one day
+
+## Features
+
+I'm currently gearing towards improving the `Category` pages.
+
+In lieu of an actual feature list, check `releases` for now:
+
+https://github.com/avindra/mikiwedia/releases
