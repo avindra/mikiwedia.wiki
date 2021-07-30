@@ -27,14 +27,23 @@ If you pick jsdelivr, you will be able to specify the version you want to have "
 
 ## `common.js` code example
 
-In short, you need to add code as below to your `common.js`.
+This is the code to use in `common.js`.
 
-Pick a different URL if you so please.
+(Note: you can run this in your console to test the script. (Firefox: `ctrl`+`shift`+`k`, Chrome: `ctrl`+`shift`+`i`)).
 
 ```js
 const el = document.createElement("script");
 el.type = "module";
 el.src = '//dra.vin/mikiwedia/index.js';
+document.body.appendChild(el);
+```
+
+Incidentally, this is how you can test locally:
+
+```js
+const el = document.createElement("script");
+el.type = "module";
+el.src = 'http://localhost:8000/index.js';
 document.body.appendChild(el);
 ```
 
