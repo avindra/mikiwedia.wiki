@@ -27,7 +27,7 @@ If you pick jsdelivr, you will be able to specify the version you want to have "
 
 ## `common.js` code example
 
-This is the code to use in `common.js`.
+This is the code to use in your [`common.js`](https://commons.wikipedia.org/wiki/Special:MyPage/common.js).
 
 (Note: you can run this in your console to test the script. (Firefox/Chrome: `ctrl`+`shift`+`i`)).
 
