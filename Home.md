@@ -1,16 +1,18 @@
-Canonical usage can be found here:
+Usage example:
 
 https://commons.wikimedia.org/wiki/User:Aavindraa/common.js
 
-## Choose a flavor
+## Install type
 
-You can either get the **rolling release**, which will automatically update as needed.
+The **rolling release** will update automatically.
 
-Or, you can pick a specific version courtesy of the CDN cacher.
+Use the other option if you want a specific version.
 
 ### 🏎️ Rolling release
 
 Set it up once, and you might just need to do a **hard reload** occasionally to download the new scripts.
+
+Any of the below can be used as the `src` value:
 
 * https://cdn.jsdelivr.net/gh/avindra/mikiwedia@main/index.js (CDN [jsdelivr](https://en.wikipedia.org/wiki/JSDelivr))
 * https://avindra.github.io/mikiwedia/index.js ([GitHub Pages](https://en.wikipedia.org/wiki/GitHub_Pages))
@@ -18,18 +20,15 @@ Set it up once, and you might just need to do a **hard reload** occasionally to 
 
 ### 🔢 Specific version
 
-If you pick jsdelivr, you will be able to specify the version you want to have "installed", so to speak. Just as an example, you could pick the old `0.2.0` release. Note: don't actually use v0.2.0 as it has known bugs.
+By using jsdelivr, you can specify a version to use. For example, you could pick the `0.2.0` release. Note: don't actually use v0.2.0 as it has known bugs.
 
 * https://cdn.jsdelivr.net/gh/avindra/mikiwedia@0.2.0/index.js
-
- * Caching should take care of most concerns, in the event of jsdelivr availability issues.
- * Manually specify new version number to get update
 
 ## `common.js` code example
 
 This is the code to use in your [`common.js`](https://commons.wikipedia.org/wiki/Special:MyPage/common.js).
 
-(Note: you can run this in your console to test the script. (Firefox/Chrome: `ctrl`+`shift`+`i`)).
+In Firefox/Chrome: `ctrl`+`shift`+`i` to use developer console.
 
 ```js
 const el = document.createElement("script");
@@ -38,29 +37,26 @@ el.src = '//dra.vin/mikiwedia/index.js';
 document.body.appendChild(el);
 ```
 
-Incidentally, this is how you can test locally:
+Local testing looks more like:
 
 ```js
-const el = document.createElement("script");
-el.type = "module";
-el.src = 'http://localhost:8000/index.js';
-document.body.appendChild(el);
+const l = document.createElement("script");
+l.type = "module";
+l.src = 'http://localhost:8000/index.js';
+document.body.appendChild(l);
 ```
 
 ## Design
 
-Since the JavaScript is loaded as regular ES modules, you'll have to trust that I will retain control of this repository.
+Design principles for JavaScript-related code:
 
-Additional design principles for JavaScript-related code:
-
-* Avoid using third-party libraries
-* Lazy-load modules with [dynamic imports](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import#dynamic_imports) if necessary (growth)
+* ES Modules
+* No third-party libraries
+* Lazy-load bigger modules with [dynamic imports](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import#dynamic_imports)
 * Use basic `fetch` whenever possible
-* No jQuery - assume Wikimedia removes it one day
+* Limit use of jQuery and builtins
 
 ## Features
-
-I'm currently gearing towards improving the `Category` pages.
 
 In lieu of an actual feature list, check `releases` for now:
 
